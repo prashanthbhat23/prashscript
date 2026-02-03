@@ -1,0 +1,23 @@
+.footer {
+  background-color: #ad1414; /* dark gray instead of black */
+  color: #ccc; /* light gray text */
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 2px solid #00d1ff; /* subtle top border for separation */
+}
+
+.footer-content p {
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.social-links a {
+  color: #00d1ff; /* blue links */
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #00b5e2; /* lighter blue on hover */
+}

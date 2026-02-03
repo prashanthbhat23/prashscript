@@ -38,3 +38,20 @@
 .box p {
   font-size: 16px;
 }
+@media (max-width: 768px) {
+  .mission-vision,
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box,
+  .card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .contact form {
+    width: 90%;
+  }
+}

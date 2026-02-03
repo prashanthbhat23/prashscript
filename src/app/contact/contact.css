@@ -1,0 +1,70 @@
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 36px;
+  color: #00d1ff;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #111;
+  color: white;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #888;
+}
+
+.contact button {
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: #00d1ff;
+  color: black;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contact button:hover {
+  background-color: #00b5e2;
+}
+@media (max-width: 768px) {
+  .mission-vision,
+  .service-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .box,
+  .card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .contact form {
+    width: 90%;
+  }
+}

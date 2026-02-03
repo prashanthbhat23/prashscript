@@ -5,6 +5,8 @@
   justify-content: center;
   align-items: center;
   text-align: center;
+  background-color: #0e0d0d;
+  color: #ccc;
 }
 
 .hero h1 {
@@ -30,4 +32,127 @@
 
 .hero button:hover {
   background-color: #00b5e2;
+}
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  .hero button {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  
+}
+.features {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #1a1a1a; /* slightly lighter black */
+}
+
+.features h2 {
+  font-size: 36px;
+  color: #00d1ff; /* bright blue */
+  margin-bottom: 40px;
+}
+
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background-color: #1a1a1a; /* dark gray instead of full black */
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 250px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.feature-card h3 {
+  color: #00d1ff; /* blue headings */
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  font-size: 16px;
+  color: #ccc; /* lighter text for readability */
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  background-color: #064553; /* highlight card on hover */
+  color: #111; /* text becomes dark on hover */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .feature-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-card {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+}
+/* .hero {
+  margin-bottom: 60px;
+} */
+/* 
+.features {
+  margin-bottom: 60px;
+} */
+.what-we-build {
+  background-color: #0e0d0d;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.what-we-build h2 {
+  color: #38bdf8;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.build-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.build-item {
+  background-color: #020617;
+  padding: 15px 25px;
+  border-radius: 10px;
+  color: #e5e7eb;
+  font-size: 16px;
+  min-width: 200px;
+}
+.who-for {
+  background-color:  #1a1a1a;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.who-for h2 {
+  color: #38bdf8;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.who-for p {
+  color: #cbd5f5;
+  font-size: 18px;
+  margin: 8px 0;
 }
